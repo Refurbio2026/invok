@@ -148,9 +148,9 @@ function ContactCards() {
     {
       I: Mail,
       label: "E-mail",
-      value: "invok@pscno.sk",
+      value: "info@pscno.sk",
       hint: "Odpovedáme do 2 pracovných dní",
-      href: "mailto:invok@pscno.sk",
+      href: "mailto:info@pscno.sk",
     },
     {
       I: Phone,

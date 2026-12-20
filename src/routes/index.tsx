@@ -609,7 +609,7 @@ function ContactSection() {
           <h3 className="text-2xl md:text-3xl font-bold">Máte záujem o predstavenie programu?</h3>
           <p className="mt-2 text-white/85 max-w-xl">Napíšte nám, zavolajte, alebo vyplňte krátky formulár pre školy na kontaktnej stránke.</p>
           <div className="mt-4 flex flex-wrap gap-x-6 gap-y-2 text-sm text-white/90">
-            <a href="mailto:invok@pscno.sk" className="inline-flex items-center gap-2 hover:underline"><Mail className="h-4 w-4" />invok@pscno.sk</a>
+            <a href="mailto:info@pscno.sk" className="inline-flex items-center gap-2 hover:underline"><Mail className="h-4 w-4" />info@pscno.sk</a>
             <a href="tel:+421944539950" className="inline-flex items-center gap-2 hover:underline"><Phone className="h-4 w-4" />+421 944 539 950</a>
           </div>
         </div>
