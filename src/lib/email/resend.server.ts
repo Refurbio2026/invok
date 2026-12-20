@@ -4,8 +4,8 @@
 const RESEND_API = "https://api.resend.com/emails";
 
 export const EMAIL_FROM = "INVOK <noreply@invok.pscno.sk>";
-export const EMAIL_REPLY_TO = "invok@pscno.sk";
-export const EMAIL_ADMIN = "invok@pscno.sk";
+export const EMAIL_REPLY_TO = "info@pscno.sk";
+export const EMAIL_ADMIN = "info@pscno.sk";
 
 type SendArgs = {
   to: string | string[];

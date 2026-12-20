@@ -51,7 +51,7 @@ function confirmationHtml(d: z.infer<typeof Schema>) {
 <h1 style="font-size:22px;margin:0 0 12px;">Ďakujeme za váš záujem, ${escapeHtml(d.meno)}!</h1>
 <p style="color:#334155;line-height:1.6;">Prijali sme vašu žiadosť o predstavenie programu <strong>INVOK</strong> pre školu <strong>${escapeHtml(d.skola)}</strong>. Koordinátor programu vás bude kontaktovať do dvoch pracovných dní.</p>
 <div style="margin:24px 0;padding:16px 20px;background:#f1f5f9;border-radius:12px;">
-<p style="margin:0;color:#475569;font-size:14px;">Ak potrebujete niečo doplniť, jednoducho odpovedzte na tento e-mail alebo nás kontaktujte na <a href="mailto:invok@pscno.sk" style="color:#0f766e;">invok@pscno.sk</a>.</p>
+<p style="margin:0;color:#475569;font-size:14px;">Ak potrebujete niečo doplniť, jednoducho odpovedzte na tento e-mail alebo nás kontaktujte na <a href="mailto:info@pscno.sk" style="color:#0f766e;">info@pscno.sk</a>.</p>
 </div>
 <p style="color:#64748b;font-size:13px;margin-top:32px;">S pozdravom,<br>tím INVOK</p>
 </div></body></html>`;
